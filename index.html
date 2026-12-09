@@ -55,16 +55,6 @@
       <div class="stats-bar">
         <div
           class="stat"
-          data-goto="experience"
-          role="button"
-          tabindex="0"
-          aria-label="Go to Experience"
-        >
-          <span class="stat-value">3+</span>
-          <span class="stat-label">Years in infra</span>
-        </div>
-        <div
-          class="stat"
           data-goto="projects"
           role="button"
           tabindex="0"
@@ -565,15 +555,19 @@
               </div>
               <span class="timeline-date">Aug 2026 – Present</span>
               <p>
-                Assigned to network device configuration and server deployment
-                across faculty infrastructure, including standing up a new DNS
-                service for the faculty.
+                Delivered the faculty's internal DNS service (Unbound, NAT-forwarded
+                and restricted to the UNAM network), configured VLANs to segment
+                the network by building, and am standing up the infrastructure
+                for two internal systems: a CI/CD-backed web server and a K3s
+                cluster managed with ArgoCD.
               </p>
               <div class="timeline-tags">
-                <span class="tag">DNS</span>
+                <span class="tag">DNS (Unbound)</span>
+                <span class="tag">VLANs</span>
+                <span class="tag">K3s</span>
+                <span class="tag">ArgoCD</span>
+                <span class="tag">CI/CD</span>
                 <span class="tag">Cisco IOS</span>
-                <span class="tag">Linux Servers</span>
-                <span class="tag">Networking</span>
               </div>
 
               <span class="detail-cue">
@@ -598,27 +592,42 @@
                   <h4><i data-lucide="target"></i> Scope</h4>
                   <p>
                     A generalist infrastructure role across several concurrent
-                    faculty projects — network equipment configuration, server
-                    deployment, and endpoint provisioning. Recently started, so
-                    what follows is the assigned scope rather than completed
-                    work; this entry gets updated as each piece ships.
+                    faculty projects: network segmentation, DNS, and the
+                    infrastructure under two internal systems. My part in the
+                    two system projects is the infrastructure side only
+                    (servers, deployment pipeline, cluster).
                   </p>
                 </div>
 
                 <div class="detail-section">
-                  <h4><i data-lucide="list-checks"></i> Assigned work</h4>
+                  <h4><i data-lucide="check-circle"></i> Delivered</h4>
                   <ul class="detail-list">
                     <li>
-                      <strong>Faculty DNS service:</strong> design and deploy a
-                      new authoritative DNS server for the faculty.
+                      <strong>Faculty DNS service:</strong> an Unbound resolver
+                      on an internal server. A NAT on the main server forwards
+                      port 53 to it, and it was rolled out by network segment.
+                      It only answers queries from inside the UNAM network.
                     </li>
                     <li>
-                      <strong>Cisco network equipment:</strong> configuration
-                      and maintenance of switching and routing infrastructure.
+                      <strong>VLAN configuration:</strong> administration and
+                      configuration of VLANs to divide the network by building
+                      across the Faculty of Engineering.
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="detail-section">
+                  <h4><i data-lucide="hammer"></i> In progress</h4>
+                  <ul class="detail-list">
+                    <li>
+                      <strong>Web server with CI/CD</strong> for a social
+                      service management system — infrastructure and delivery
+                      pipeline only.
                     </li>
                     <li>
-                      <strong>Server deployment:</strong> provisioning and
-                      configuration of Linux servers for internal services.
+                      <strong>K3s server for inventory management,</strong>
+                      deployed and monitored through ArgoCD — infrastructure
+                      only.
                     </li>
                   </ul>
                 </div>
@@ -626,12 +635,12 @@
                 <div class="detail-section">
                   <h4><i data-lucide="link"></i> Why this connects</h4>
                   <p>
-                    The DNS assignment maps directly onto two years of running
-                    Pi-hole with Unbound as a recursive resolver in my home lab
-                    — deliberately kept outside the Kubernetes cluster so name
-                    resolution survives a cluster failure. The Cisco work builds
-                    on CCNA and CCNP Enterprise coursework plus hands-on switch
-                    configuration during my social service.
+                    The DNS work builds on two years of running Pi-hole with
+                    Unbound as a recursive resolver in my home lab, and the K3s
+                    and ArgoCD projects use the same GitOps workflow I run
+                    there. The VLAN work builds on CCNA and CCNP Enterprise
+                    coursework plus the switch configuration I did during my
+                    social service.
                   </p>
                 </div>
               </template>
@@ -652,14 +661,17 @@
               </div>
               <span class="timeline-date">Jun 2026 – Present</span>
               <p>
-                Build and maintain automated business workflows in Salesforce,
-                and maintain two AI agents running in the company platform.
+                Build Salesforce dashboards with Lightning Web Components,
+                customer-satisfaction survey systems with automated send and
+                analysis flows, and n8n AI agents that prospect customers over
+                WhatsApp and Telegram.
               </p>
               <div class="timeline-tags">
                 <span class="tag">Salesforce</span>
+                <span class="tag">LWC</span>
                 <span class="tag">Workflow Automation</span>
-                <span class="tag">AI Agents</span>
                 <span class="tag">n8n</span>
+                <span class="tag">AI Agents</span>
               </div>
 
               <span class="detail-cue">
@@ -682,42 +694,40 @@
                   <h4><i data-lucide="target"></i> What the role is</h4>
                   <p>
                     Automating internal business processes so they run without
-                    manual handoffs. The work splits between Salesforce flow
-                    automation and ongoing maintenance of two AI agents already
-                    live in the company platform.
+                    manual handoffs, mostly on Salesforce, plus AI agents that
+                    handle first contact with prospective customers.
                   </p>
                 </div>
 
                 <div class="detail-section">
-                  <h4><i data-lucide="check-circle"></i> Focus areas</h4>
+                  <h4><i data-lucide="check-circle"></i> What I build</h4>
                   <ul class="detail-list">
                     <li>
-                      <strong>Salesforce automation:</strong> building flows
-                      that replace manual, repeated steps in business processes.
+                      <strong>Salesforce dashboards:</strong> panels built as
+                      Lightning Web Components (HTML, CSS, JS), developed with
+                      AI-assisted tooling.
                     </li>
                     <li>
-                      <strong>AI agent maintenance:</strong> keeping two
-                      production agents running and iterating on their behaviour
-                      — debugging live systems rather than prototyping.
+                      <strong>Satisfaction surveys:</strong> survey systems in
+                      LWC, with automated flows that send the surveys and
+                      analyse the responses inside Salesforce.
                     </li>
                     <li>
-                      <strong>n8n:</strong> light exposure here; most of my
-                      hands-on n8n time comes from self-hosting it on my own
-                      server.
+                      <strong>Prospecting agents:</strong> AI agents in n8n that
+                      reach out to prospective customers over WhatsApp and
+                      Telegram.
                     </li>
                   </ul>
                 </div>
 
                 <div class="detail-section">
-                  <h4>
-                    <i data-lucide="link"></i> How it fits
-                  </h4>
+                  <h4><i data-lucide="link"></i> How it fits</h4>
                   <p>
                     Different domain, same core discipline: find the manual step
                     that happens over and over, make it run on its own, and keep
-                    it running once it is in production. Operating live AI
-                    agents in particular is closer to on-call ownership than to
-                    building something and handing it off.
+                    it running once it is in production. I already self-host n8n
+                    on my own server, so the agent work builds on tooling I run
+                    myself.
                   </p>
                 </div>
               </template>
